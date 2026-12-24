@@ -1,18 +1,55 @@
-# 💫 About Me:
-I’m a full-stack and backend developer passionate about building scalable applications, modern APIs, and end-to-end product experiences. I’m actively looking for new opportunities, collaboration, and exciting projects to build.
+# Hi, I'm Harsh Dubey 👋
 
+### AI Engineer building AI agents and the backend systems that run them.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshdubey6/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:dubeyharsh320@gmail.com) 
+I'm an AI engineer focused on AI agents, LLM applications, and making AI features faster and cheaper to run. I also have a strong grounding in backend development, so I can build the APIs, data layers, and background jobs that AI products depend on.
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Gunicorn](https://img.shields.io/badge/gunicorn-%298729.svg?style=for-the-badge&logo=gunicorn&logoColor=white) ![Neo4J](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=harshdubey6&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=harshdubey6&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=harshdubey6&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.harshdubey.online/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/harshdubey6/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dubeyharsh320@gmail.com)
 
----
-[![](https://visitcount.itsvg.in/api?id=harshdubey6&icon=0&color=0)](https://visitcount.itsvg.in)
+## What I do
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- **AI agents and LLM apps:** retrieval (RAG), prompt and context design, and support for multiple model providers
+- **AI optimization:** using fewer tokens and avoiding model calls that aren't needed
+- **Backend engineering:** clean, typed APIs, background jobs, databases, and authentication
+- **Frontend when needed:** interfaces for AI products with React, Next.js, and Tailwind CSS
+
+## Featured projects
+
+### [ReviewScope](https://github.com/harshdubey6/ReviewScope)
+An open-source, self-hostable AI code reviewer for GitHub pull requests.
+- Runs fast static checks on each PR, with an optional LLM review for deeper issues
+- Uses RAG to give the model relevant code from the repository, within a set token budget
+- Processes reviews in background workers, so webhooks stay fast
+
+`TypeScript` `Hono` `Next.js` `PostgreSQL` `Redis` `BullMQ` `Qdrant`
+
+### [KrishiAI](https://github.com/harshdubey6/krishiAI) · [Live demo](https://aikrishi.vercel.app)
+An AI assistant for farmers. It diagnoses crop problems from a photo and offers follow-up chat, crop guides, weather, and market prices.
+
+`Next.js` `TypeScript` `Gemini` `Prisma`
+
+### [SQL Vault](https://github.com/harshdubey6/SQL-VAULT) · [Live site](https://sql-vault-ten.vercel.app)
+A private library for saving, searching, and versioning SQL queries, with rate-limited login and validation on every action.
+
+`Next.js` `TypeScript` `PostgreSQL` `Drizzle ORM`
+
+## Tech stack
+
+| Area | Tools |
+|---|---|
+| **Languages** | TypeScript, JavaScript, Python, C++ |
+| **AI** | LLM APIs, RAG, vector search (Qdrant), Gemini |
+| **Backend** | Node.js, NestJS, FastAPI, Hono, Socket.IO |
+| **Databases** | PostgreSQL, MySQL, MongoDB, Redis, Neo4j |
+| **Frontend** | React, Next.js, Redux, Tailwind CSS |
+| **Cloud and DevOps** | Docker, Kubernetes, AWS, Google Cloud, Vercel |
+
+## Right now
+
+- 🤖 Studying how to design AI agents that are reliable and cost-efficient
+- 🌱 Exploring open-source projects such as [nanocoder](https://github.com/Nano-Collective/nanocoder), a terminal coding agent, and [cve-bin-tool](https://github.com/ossf/cve-bin-tool), a vulnerability scanner
+- 💼 Open to new roles and collaborations in AI engineering
+
+**Building something with AI agents?** [Send me an email](mailto:dubeyharsh320@gmail.com). I'd be glad to talk.
