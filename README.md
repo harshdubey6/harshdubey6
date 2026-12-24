@@ -1,5 +1,7 @@
 # Hi, I'm Harsh Dubey 👋
 
+<img src="./assets/header.svg" width="100%" alt="Animated terminal introducing Harsh Dubey, AI Engineer, with an agent loop: plan, retrieve, act, check">
+
 ### AI Engineer building AI agents and the backend systems that run them.
 
 I'm an AI engineer focused on AI agents, LLM applications, and making AI features faster and cheaper to run. I also have a strong grounding in backend development, so I can build the APIs, data layers, and background jobs that AI products depend on.
@@ -12,10 +14,11 @@ I'm an AI engineer focused on AI agents, LLM applications, and making AI feature
 
 - **AI agents and LLM apps:** retrieval (RAG), prompt and context design, and support for multiple model providers
 - **AI optimization:** using fewer tokens and avoiding model calls that aren't needed
+- **Cloud AI:** multiple projects built with Azure AI Foundry, including a live text-to-SQL project, plus hands-on work with Azure and AWS
 - **Backend engineering:** clean, typed APIs, background jobs, databases, and authentication
 - **Frontend when needed:** interfaces for AI products with React, Next.js, and Tailwind CSS
 
-## Featured projects
+## Featured project
 
 ### [ReviewScope](https://github.com/harshdubey6/ReviewScope)
 An open-source, self-hostable AI code reviewer for GitHub pull requests.
@@ -25,31 +28,26 @@ An open-source, self-hostable AI code reviewer for GitHub pull requests.
 
 `TypeScript` `Hono` `Next.js` `PostgreSQL` `Redis` `BullMQ` `Qdrant`
 
-### [KrishiAI](https://github.com/harshdubey6/krishiAI) · [Live demo](https://aikrishi.vercel.app)
-An AI assistant for farmers. It diagnoses crop problems from a photo and offers follow-up chat, crop guides, weather, and market prices.
+## Open-source contributions
 
-`Next.js` `TypeScript` `Gemini` `Prisma`
+| Project | What I contributed | Type |
+|---|---|---|
+| [**nanocoder**](https://github.com/Nano-Collective/nanocoder)<br>AI coding agent for the terminal | [#2882](https://github.com/Nano-Collective/nanocoder/issues/2882): traced 11 Windows test failures to path handling in three spec files, and [wrote a fix](https://github.com/Nano-Collective/nanocoder/compare/main...harshdubey6:nanocoder:test/windows-path-specs) on my fork | Bug report, fix in progress |
+| [**cve-bin-tool**](https://github.com/ossf/cve-bin-tool)<br>Vulnerability scanner | [#6512](https://github.com/ossf/cve-bin-tool/issues/6512): found that UTF-16 `requirements.txt` files are skipped with no error, so nothing gets checked | Bug report |
 
-### [SQL Vault](https://github.com/harshdubey6/SQL-VAULT) · [Live site](https://sql-vault-ten.vercel.app)
-A private library for saving, searching, and versioning SQL queries, with rate-limited login and validation on every action.
-
-`Next.js` `TypeScript` `PostgreSQL` `Drizzle ORM`
+[See all my open-source activity →](https://github.com/search?q=author%3Aharshdubey6+-user%3Aharshdubey6&type=issues)
 
 ## Tech stack
 
 | Area | Tools |
 |---|---|
 | **Languages** | TypeScript, JavaScript, Python, C++ |
-| **AI** | LLM APIs, RAG, vector search (Qdrant), Gemini |
+| **AI** | LLM APIs, RAG, vector search (Qdrant), Azure AI Foundry, Gemini |
 | **Backend** | Node.js, NestJS, FastAPI, Hono, Socket.IO |
 | **Databases** | PostgreSQL, MySQL, MongoDB, Redis, Neo4j |
 | **Frontend** | React, Next.js, Redux, Tailwind CSS |
-| **Cloud and DevOps** | Docker, Kubernetes, AWS, Google Cloud, Vercel |
+| **Cloud and DevOps** | Azure, AWS, Google Cloud, Docker, Kubernetes, Vercel |
 
-## Right now
-
-- 🤖 Studying how to design AI agents that are reliable and cost-efficient
-- 🌱 Exploring open-source projects such as [nanocoder](https://github.com/Nano-Collective/nanocoder), a terminal coding agent, and [cve-bin-tool](https://github.com/ossf/cve-bin-tool), a vulnerability scanner
-- 💼 Open to new roles and collaborations in AI engineering
+---
 
 **Building something with AI agents?** [Send me an email](mailto:dubeyharsh320@gmail.com). I'd be glad to talk.
