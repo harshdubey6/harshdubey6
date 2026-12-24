@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" role="img" aria-labelledby="t d">
+<title id="t">Harsh Dubey, AI Engineer</title>
+<desc id="d">Animated terminal: AI agents, LLM apps, AI optimization and backend, followed by an agent loop of plan, retrieve, act and check.</desc>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",Menlo,monospace;font-size:17px}
+.p{fill:#3fb950}.cmd{fill:#e6edf3}.out{fill:#9da7b3}.name{fill:#79c0ff;font-size:22px;font-weight:600}
+.n{fill:#161b22;stroke:#3d444d}.nt{fill:#e6edf3}.a{fill:none;stroke:#6e7681;stroke-width:1.5}
+.hot{fill:#1f6feb;fill-opacity:.3;stroke:#79c0ff;stroke-width:2;opacity:0;animation:hot 4s linear infinite}
+.f{animation:f .4s ease-out both}
+@keyframes f{from{opacity:0}to{opacity:1}}
+@keyframes hot{0%,30%,100%{opacity:0}5%,22%{opacity:1}}
+#c1 rect{animation:t1 0.33s steps(6) 0.4s both}@keyframes t1{from{width:0}to{width:61px}}
+#c2 rect{animation:t2 0.71s steps(13) 1.63s both}@keyframes t2{from{width:0}to{width:133px}}
+#c3 rect{animation:t3 0.88s steps(16) 3.2399999999999998s both}@keyframes t3{from{width:0}to{width:163px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="798" height="338" rx="12" fill="#0d1117" stroke="#3d444d"/>
+<path d="M1 40H799" stroke="#3d444d"/>
+<circle cx="24" cy="21" r="6" fill="#ff5f57"/><circle cx="44" cy="21" r="6" fill="#febc2e"/><circle cx="64" cy="21" r="6" fill="#28c840"/>
+<text x="400" y="26" text-anchor="middle" class="out" style="font-size:14px">harsh@github</text>
+<clipPath id="c1"><rect x="54" y="58" width="61" height="28"/></clipPath><text x="32" y="78" class="p">$</text><text x="54" y="78" class="cmd" clip-path="url(#c1)" textLength="61">whoami</text>
+<text x="32" y="108" class="name f" style="animation-delay:0.93s">Harsh Dubey, AI Engineer</text>
+<clipPath id="c2"><rect x="54" y="130" width="133" height="28"/></clipPath><text x="32" y="150" class="p">$</text><text x="54" y="150" class="cmd" clip-path="url(#c2)" textLength="133">cat focus.txt</text>
+<text x="32" y="180" class="out f" style="animation-delay:2.54s">AI agents / LLM apps / AI optimization / backend</text>
+<clipPath id="c3"><rect x="54" y="202" width="163" height="28"/></clipPath><text x="32" y="222" class="p">$</text><text x="54" y="222" class="cmd" clip-path="url(#c3)" textLength="163">agent run --loop</text>
+<g class="f" style="animation-delay:4.32s"><rect x="32" y="246" width="142" height="44" rx="8" class="n"/><rect x="32" y="246" width="142" height="44" rx="8" class="hot" style="animation-delay:4.72s"/><text x="103" y="274" text-anchor="middle" class="nt">Plan</text><path d="M180 268h42m-7 -6 7 6 -7 6" class="a"/><rect x="230" y="246" width="142" height="44" rx="8" class="n"/><rect x="230" y="246" width="142" height="44" rx="8" class="hot" style="animation-delay:5.72s"/><text x="301" y="274" text-anchor="middle" class="nt">Retrieve</text><path d="M378 268h42m-7 -6 7 6 -7 6" class="a"/><rect x="428" y="246" width="142" height="44" rx="8" class="n"/><rect x="428" y="246" width="142" height="44" rx="8" class="hot" style="animation-delay:6.72s"/><text x="499" y="274" text-anchor="middle" class="nt">Act</text><path d="M576 268h42m-7 -6 7 6 -7 6" class="a"/><rect x="626" y="246" width="142" height="44" rx="8" class="n"/><rect x="626" y="246" width="142" height="44" rx="8" class="hot" style="animation-delay:7.72s"/><text x="697" y="274" text-anchor="middle" class="nt">Check</text><path d="M697 296v22H103v-18m-6 7 6 -7 6 7" class="a"/></g>
+</svg>
